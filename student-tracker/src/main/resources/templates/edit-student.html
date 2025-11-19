@@ -1,0 +1,7 @@
+<h2>Edit Student</h2>
+
+<form th:action="@{'/students/edit/' + ${student.id}}" method="post">
+    Name: <input type="text" name="name" th:value="${student.name}"><br><br>
+    Email: <input type="email" name="email" th:value="${student.email}"><br><br>
+    <button type="submit">Update</button>
+</form>
